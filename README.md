@@ -1,5 +1,7 @@
 # Data Intelligence Dashboard
 
+**[▶ Try the live dashboard](https://parth-data-dashboard.streamlit.app/)**
+
 > Transform raw data into actionable insights instantly.
 
 ---
