@@ -2,53 +2,39 @@
 
 **[▶ Try the live dashboard](https://parth-data-dashboard.streamlit.app/)**
 
-> Transform raw data into actionable insights instantly.
-
----
-
-## Overview
-A modern, dataset-agnostic analytics dashboard that automatically analyzes CSV files,
-generates key insights, and detects anomalies.
-
----
+A Streamlit app to check, clean and explore CSV files and spot unusual values.
 
 ## Features
-- Works with any dataset
-- Automated insight generation
-- Anomaly detection
-- Interactive visualizations
-- Clean UI
-
----
+- Built-in sample data for a quick demo
+- Duplicate removal and missing-value handling
+- Click a bar to filter the dashboard
+- Animated running totals for data with dates
+- Chart studio: scatter, box, histogram, treemap and 3D scatter
+- Anomaly detection using standard deviation or IQR
+- Download cleaned data and flagged rows
 
 ## Tech Stack
-- Python
-- Pandas
-- Streamlit
-- Matplotlib
-
----
+Python, Pandas, NumPy, Streamlit, Plotly
 
 ## Screenshots
+### Overview
+![Overview](assets/overview.png)
 
-### Dashboard
-![Dashboard](assets/Screenshot 2026-04-10 184731.png)
+### Click to filter
+![Click to filter](assets/click-filter.png)
 
-### Insights
-![Insights](assets/Screenshot 2026-04-10 184750.png)
+### Chart studio
+![Chart studio](assets/chart-studio.png)
 
-### Charts
-![Charts](assets/Screenshot 2026-04-10 184843.png)
-
----
+### Anomaly detection
+![Anomaly detection](assets/anomalies.png)
 
 ## How to Run
-
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
 
-## 👨‍💻 Author
+## Author
 Parth Borse  
-🔗 GitHub: https://github.com/Parth-Borse10  
-🔗 LinkedIn: www.linkedin.com/in/parth-borse
+[GitHub](https://github.com/Parth-Borse10) · [LinkedIn](https://www.linkedin.com/in/parth-borse)
